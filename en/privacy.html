@@ -11,7 +11,7 @@
 <header>
 <p class="lang"><a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Apps by Bastian Grupe · Last updated: 14 November 2026</p>
+<p class="meta">Apps by Bastian Grupe · Last updated: 30 November 2026</p>
 </header>
 <main>
 <nav class="toc" aria-label="Contents">
@@ -24,7 +24,6 @@
 <li>Apps:
   <a href="#airportcontrol">AirportControl</a> ·
   <a href="#carmanager">CarManager</a> ·
-  <a href="#healthmanager">HealthManager</a> ·
   <a href="#homemonitor">HomeMonitor</a> ·
   <a href="#silverbox">Silverbox</a> ·
   <a href="#weerelay">WeeRelay</a></li>
@@ -79,18 +78,6 @@ Email: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <li><strong>Permissions:</strong> none.</li>
 <li><strong>Demo mode</strong> uses invented sample data kept in memory only. It is never synced or indexed.</li>
 <li><strong>Deleting your data:</strong> delete single entries, a vehicle (Settings › Delete This Vehicle) or everything (Settings › Data Management › Delete All Data). Deletions are synced to iCloud. Deleting the app removes only the local copy; to remove the iCloud copy, delete the CarManager data in your device’s iCloud storage settings.</li>
-</ul>
-
-<h2 id="healthmanager">HealthManager</h2>
-<p>A Mac app that turns your Apple Health export into monthly and yearly comparisons.</p>
-<ul>
-<li><strong>Reading:</strong> the app reads the Apple Health XML file you choose or drop into the window, without changing it. It has no direct access to HealthKit or iCloud.</li>
-<li><strong>Stored on your Mac:</strong> daily values, source names (devices and apps that recorded the data) and the name of the imported file, in a database inside the app’s container. During an import, samples are staged in temporary files that are removed afterwards. A successful new import replaces the previous data; a failed or cancelled import keeps it. The app does not encrypt its database itself; protection depends on your Mac’s disk encryption.</li>
-<li><strong>Transmitted:</strong> nothing. The app has no network access.</li>
-<li><strong>Exports:</strong> CSV and JSON exports contain dates, values, units and source names; the HTML report contains comparisons for all metrics. You choose where they are saved.</li>
-<li><strong>Permissions:</strong> none apart from access to files you choose.</li>
-<li><strong>Demo mode</strong> contains only invented data and never opens your saved data.</li>
-<li><strong>Deleting your data:</strong> delete the folder <code>~/Library/Containers/me.bgrupe.HealthManager</code>, and separately any XML files, exports and backups you no longer need. Removing the app alone leaves this data behind.</li>
 </ul>
 
 <h2 id="homemonitor">HomeMonitor</h2>
