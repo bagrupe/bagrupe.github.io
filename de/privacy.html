@@ -11,7 +11,7 @@
 <header>
 <p class="lang"><a href="../en/privacy.html" hreflang="en" lang="en">English</a></p>
 <h1>Datenschutzerklärung</h1>
-<p class="meta">Apps von Bastian Grupe · Stand: 14. November 2026</p>
+<p class="meta">Apps von Bastian Grupe · Stand: 30. November 2026</p>
 </header>
 <main>
 <nav class="toc" aria-label="Inhalt">
@@ -24,7 +24,6 @@
 <li>Apps:
   <a href="#airportcontrol">AirportControl</a> ·
   <a href="#carmanager">CarManager</a> ·
-  <a href="#healthmanager">HealthManager</a> ·
   <a href="#homemonitor">HomeMonitor</a> ·
   <a href="#silverbox">Silverbox</a> ·
   <a href="#weerelay">WeeRelay</a></li>
@@ -79,18 +78,6 @@ E-Mail: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <li><strong>Berechtigungen:</strong> keine.</li>
 <li>Der <strong>Demo-Modus</strong> nutzt erfundene Beispieldaten, die nur im Arbeitsspeicher liegen. Sie werden nie synchronisiert oder indiziert.</li>
 <li><strong>Daten löschen:</strong> Lösche einzelne Einträge, ein Fahrzeug („Einstellungen“ › „Dieses Fahrzeug löschen“) oder alles („Einstellungen“ › „Datenverwaltung“ › „Alle Daten löschen“). Löschungen werden mit iCloud synchronisiert. Das Löschen der App entfernt nur die lokale Kopie; die iCloud-Kopie löschst du in den iCloud-Speichereinstellungen deines Geräts bei CarManager.</li>
-</ul>
-
-<h2 id="healthmanager">HealthManager</h2>
-<p>Eine Mac-App, die deinen Apple-Health-Export in Monats- und Jahresvergleiche verwandelt.</p>
-<ul>
-<li><strong>Einlesen:</strong> Die App liest die Apple-Health-XML-Datei, die du auswählst oder ins Fenster ziehst, ohne sie zu verändern. Sie hat keinen direkten Zugriff auf HealthKit oder iCloud.</li>
-<li><strong>Auf deinem Mac gespeichert:</strong> Tageswerte, Quellnamen (Geräte und Apps, die die Daten erfasst haben) und der Name der importierten Datei, in einer Datenbank im Container der App. Während eines Imports werden Messwerte in temporären Dateien zwischengespeichert und danach entfernt. Ein erfolgreicher neuer Import ersetzt die bisherigen Daten; bei einem Fehler oder Abbruch bleiben sie erhalten. Die App verschlüsselt ihre Datenbank nicht selbst; der Schutz hängt von der Festplattenverschlüsselung deines Macs ab.</li>
-<li><strong>Übertragen:</strong> nichts. Die App hat keinen Netzwerkzugriff.</li>
-<li><strong>Exporte:</strong> CSV- und JSON-Exporte enthalten Datum, Werte, Einheiten und Quellnamen; der HTML-Bericht enthält die Vergleiche aller Messgrößen. Du bestimmst den Speicherort.</li>
-<li><strong>Berechtigungen:</strong> keine außer dem Zugriff auf Dateien, die du auswählst.</li>
-<li>Der <strong>Demo-Modus</strong> enthält nur erfundene Daten und öffnet deine gespeicherten Daten nie.</li>
-<li><strong>Daten löschen:</strong> Lösche den Ordner <code>~/Library/Containers/me.bgrupe.HealthManager</code> und separat alle XML-Dateien, Exporte und Sicherungen, die du nicht mehr brauchst. Das Entfernen der App allein lässt diese Daten zurück.</li>
 </ul>
 
 <h2 id="homemonitor">HomeMonitor</h2>
