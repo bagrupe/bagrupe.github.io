@@ -10,7 +10,7 @@ GitHub Pages from `main` at the repository root (`.nojekyll`: files are served a
 | Support (en) | `https://bagrupe.github.io/en/support.html#<app>` |
 | Support (de) | `https://bagrupe.github.io/de/support.html#<app>` |
 
-`<app>` is the lowercase app name (`airportcontrol`, `carmanager`, …). Each app's
+`<app>` is the lowercase app name (`airportcontrol`, `autofuchs`, …). Each app's
 `Store/privacy-url.{en,de}.txt` and `Store/support-url.{en,de}.txt` point here.
 
 ## Rules
