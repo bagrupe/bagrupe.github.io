@@ -74,10 +74,11 @@ E-Mail: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <li><strong>Gespeichert:</strong> die Daten, die du eingibst — Fahrzeuge (Name, Marke, Modell, Baujahr, Kennzeichen, Kauf- oder Leasingdaten), Tankvorgänge, Anschaffungen und laufende Kosten mit deinen Notizen sowie Leasingverträge. Die App speichert sie auf deinem Gerät und merkt sich dort auch, welches Fahrzeug du zuletzt ausgewählt hast.</li>
 <li><strong>iCloud:</strong> Die App synchronisiert deine Daten zwischen deinen Geräten über die private Datenbank deines eigenen iCloud-Kontos (CloudKit). Nur du hast Zugriff darauf, ich nicht. Bist du nicht bei iCloud angemeldet, bleiben die Daten auf dem Gerät.</li>
 <li><strong>Spotlight und Siri:</strong> Name, Marke und Modell der Fahrzeuge kommen in den Suchindex auf deinem Gerät, damit du ein Fahrzeug finden und mit Siri oder Kurzbefehlen öffnen kannst. Kennzeichen und Kosten werden nicht indiziert.</li>
+<li><strong>Claude (nur Mac, optional):</strong> AutoFuchs für Mac enthält einen Helfer, mit dem Claude Desktop oder Claude Code lesen kann, was die App zeigt – wenn du ihn selbst in Claude einträgst. Solange die App läuft, schreibt sie eine Kopie dessen, was ihre Bildschirme zeigen, in eine Datei auf deinem Mac (<code>~/Library/Group Containers/VBR4P743AQ.me.bgrupe.CarManager</code>): deine Fahrzeuge samt Kennzeichen, ihre Kennzahlen und alle Tank-, Betriebskosten- und Kaufeinträge. Die Datei bleibt nach dem Beenden der App erhalten und wird nicht synchronisiert. AutoFuchs selbst schickt sie nirgendwohin. Verbindest du den Helfer mit Claude, liest Claude sie, wenn du danach fragst, und das Gelesene wird Teil deines Gesprächs mit Claude nach der Datenschutzerklärung von Anthropic. Der Helfer kann nichts ändern. Der Demomodus teilt nie etwas.</li>
 <li><strong>Import und Export:</strong> Ein Export ist eine JSON-Datei mit allen Daten der gewählten Fahrzeuge, einschließlich Kennzeichen und Notizen. Sie ist nicht verschlüsselt. Du bestimmst den Speicherort; legst du sie auf einem Cloud-Laufwerk ab oder gibst sie weiter, verarbeitet dieser Dienst oder Empfänger sie. Ein Import liest nur die Datei, die du auswählst.</li>
 <li><strong>Berechtigungen:</strong> keine.</li>
 <li>Der <strong>Demo-Modus</strong> nutzt erfundene Beispieldaten, die nur im Arbeitsspeicher liegen. Sie werden nie synchronisiert oder indiziert.</li>
-<li><strong>Daten löschen:</strong> Lösche einzelne Einträge, ein Fahrzeug („Einstellungen“ › „Dieses Fahrzeug löschen“) oder alles („Einstellungen“ › „Datenverwaltung“ › „Alle Daten löschen“). Löschungen werden mit iCloud synchronisiert. Das Löschen der App entfernt nur die lokale Kopie; die iCloud-Kopie löschst du in den iCloud-Speichereinstellungen deines Geräts bei AutoFuchs.</li>
+<li><strong>Daten löschen:</strong> Lösche einzelne Einträge, ein Fahrzeug („Einstellungen“ › „Dieses Fahrzeug löschen“) oder alles („Einstellungen“ › „Datenverwaltung“ › „Alle Daten löschen“). Löschungen werden mit iCloud synchronisiert. Das Löschen der App entfernt nur die lokale Kopie; die iCloud-Kopie löschst du in den iCloud-Speichereinstellungen deines Geräts bei AutoFuchs. Auf dem Mac lösche zusätzlich <code>~/Library/Group Containers/VBR4P743AQ.me.bgrupe.CarManager</code>.</li>
 </ul>
 
 <h2 id="homemonitor">HomeMonitor</h2>
@@ -86,11 +87,11 @@ E-Mail: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <ul>
 <li>Mit deiner Erlaubnis liest die App dein Haupt-Zuhause: Räume, Gerätenamen, Sensorwerte (zum Beispiel Temperatur, Luftfeuchtigkeit, Luftqualität, Bewegung, Kontakt, Rauch, Wasserlecks), Gerätezustände, Batteriestände, Szenen und Automationen.</li>
 <li>Sie schaltet Geräte und startet Szenen nur, wenn du es veranlasst.</li>
-<li>HomeKit-Daten werden weder an mich noch an Dritte übertragen.</li>
+<li>Die App überträgt HomeKit-Daten weder an mich noch an Dritte. Auf dem Mac kannst du Claude sie lesen lassen (siehe <em>Claude</em> unten).</li>
 </ul>
 <h3>Auf deinem Gerät gespeichert</h3>
 <ul>
-<li>Die Geräteliste, deine Grenzwerte und Favoriten, der Batterieverlauf (3, 6 oder 12 Monate) und ein Ereignisprotokoll mit Warnungen und Ereignissen wie Bewegung, Türkontakten und Änderungen der Alarmanlage (7 bis 90 Tage). Das Ereignisprotokoll kann zeigen, wann jemand zu Hause ist; es verlässt dein Gerät nie.</li>
+<li>Die Geräteliste, deine Grenzwerte und Favoriten, der Batterieverlauf (3, 6 oder 12 Monate) und ein Ereignisprotokoll mit Warnungen und Ereignissen wie Bewegung, Türkontakten und Änderungen der Alarmanlage (7 bis 90 Tage). Das Ereignisprotokoll kann zeigen, wann jemand zu Hause ist; die App schickt es nirgendwohin, und nur seine neuesten 200 Einträge erreichen Claude – und nur, wenn du Claude selbst verbindest (siehe unten).</li>
 <li>Namen von AirPlay-Lautsprechern und Fernsehern in deinem lokalen Netzwerk.</li>
 <li>Messwerte und Szenennamen für das Widget und die Szenensteuerung, in einem Container, den nur die App und ihr Widget lesen können.</li>
 <li>Das Home-Assistant-Token und die Viessmann-Anmeldetokens liegen im Schlüsselbund nur auf diesem Gerät und werden nicht synchronisiert.</li>
@@ -110,6 +111,7 @@ E-Mail: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <ul>
 <li><strong>Mitteilungen</strong> entstehen auf deinem Gerät und zeigen Raumnamen, Gerätenamen und Werte.</li>
 <li>Die <strong>Zusammenfassung</strong> deines Zuhauses schreibt Apple Intelligence auf deinem Gerät.</li>
+<li><strong>Claude (nur Mac, optional):</strong> HomeMonitor für Mac enthält einen Helfer, mit dem Claude Desktop oder Claude Code lesen kann, was die App zeigt – wenn du ihn selbst in Claude einträgst. Solange die App läuft, schreibt sie eine Kopie dessen, was ihre Bildschirme zeigen, in eine Datei auf deinem Mac (<code>~/Library/Group Containers/group.me.bgrupe.HomeMonitor</code>): Räume, Sensorwerte mit deinen Grenzwerten, Geräte und ihr Zustand, Batterien, Szenen, Automationen, Heizungswerte, Verbindungsstatus und die neuesten 200 Einträge des Ereignisprotokolls. Keine Tokens oder Passwörter. Die Datei bleibt nach dem Beenden der App erhalten. HomeMonitor selbst schickt sie nirgendwohin. Verbindest du den Helfer mit Claude, liest Claude sie, wenn du danach fragst, und das Gelesene wird Teil deines Gesprächs mit Claude nach der Datenschutzerklärung von Anthropic. Der Helfer kann nichts in deinem Zuhause oder der App ändern. Der Demomodus teilt nie etwas.</li>
 <li><strong>Berechtigungen:</strong> HomeKit, lokales Netzwerk (um AirPlay-Geräte zu finden und Home Assistant zu erreichen) und Mitteilungen. Auf dem Mac kannst du die App außerdem beim Anmelden öffnen lassen.</li>
 <li>Der <strong>Demo-Modus</strong> nutzt erfundene Daten, fragt nach keinen Berechtigungen und kontaktiert keinen Server.</li>
 </ul>
