@@ -11,7 +11,7 @@
 <header>
 <p class="lang"><a href="../en/privacy.html" hreflang="en" lang="en">English</a></p>
 <h1>Datenschutzerklärung</h1>
-<p class="meta">Apps von Bastian Grupe · Stand: 30. November 2026</p>
+<p class="meta">Apps von Bastian Grupe · Stand: 8. Dezember 2026</p>
 </header>
 <main>
 <nav class="toc" aria-label="Inhalt">
@@ -139,7 +139,7 @@ E-Mail: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <li>Die Relay-Adresse, der Fingerabdruck eines Zertifikats, dem du vertraut hast, Anzeige- und Mitteilungseinstellungen (einschließlich der Namen stummgeschalteter Unterhaltungen und der zuletzt geöffneten Unterhaltung), Einstellungen für den Bild-Upload (Serveradresse und Benutzername) und, falls du eines gewählt hast, eine Kopie deines Chat-Hintergrundbilds.</li>
 <li>Das Relay-Passwort und das Upload-Passwort liegen im Schlüsselbund nur auf diesem Gerät: Sie werden nicht synchronisiert, und ein Backup kann sie nicht auf einem anderen Gerät wiederherstellen. Lässt du das automatische Ausfüllen von Passwörtern deinen Relay-Zugang sichern, liegt er in deinen Apple-Passwörtern unter deiner Kontrolle.</li>
 <li>Ein Verbindungsprotokoll mit Verbindungsereignissen und Zeiten (keine Nachrichten, Passwörter oder Serveradressen), begrenzt auf etwa 512 KB. Auf dem Mac entsteht ein optionales Link-Diagnoseprotokoll nur, wenn du „Hilfe“ › „Link-Zeiger-Diagnose sichern“ wählst.</li>
-<li>Nachrichten werden nicht gespeichert; sie liegen nur im Arbeitsspeicher, solange die App verbunden ist.</li>
+<li>Nachrichten liegen nur im Arbeitsspeicher, solange die App verbunden ist. Auf die Festplatte kommen sie nur, wenn du auf dem Mac <strong>Nachrichten mit Claude teilen</strong> einschaltest (siehe <em>Claude</em> unten).</li>
 </ul>
 <h3>Übertragen</h3>
 <ul>
@@ -153,13 +153,14 @@ E-Mail: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <ul>
 <li><strong>Mitteilungen</strong> entstehen auf deinem Gerät und zeigen Absender oder Unterhaltung und den Nachrichtentext.</li>
 <li><strong>Antwortvorschläge</strong> (optional, standardmäßig aus) erzeugt Apple Intelligence auf deinem Gerät.</li>
+<li><strong>Claude (nur Mac, optional):</strong> WeeRelay für Mac enthält einen Helfer, mit dem Claude Desktop oder Claude Code lesen kann, was die App zeigt – wenn du ihn selbst in Claude einträgst. Solange die App läuft, schreibt sie eine Übersicht in eine Datei auf deinem Mac (<code>~/Library/Group Containers/VBR4P743AQ.me.bgrupe.WeeRelay</code>): Verbindungsstatus, Namen der Unterhaltungen, Themen, Zahl ungelesener Nachrichten und Nick-Listen. Die neuesten Nachrichten (bis zu 50 je Unterhaltung) und deine Erwähnungen kommen nur hinzu, solange <strong>Einstellungen › Claude › Nachrichten mit Claude teilen</strong> eingeschaltet ist (standardmäßig aus); schaltest du es aus, verschwinden sie innerhalb von Sekunden aus der Datei. Die Datei bleibt nach dem Beenden der App erhalten. WeeRelay selbst schickt sie nirgendwohin. Verbindest du den Helfer mit Claude, liest Claude sie, wenn du danach fragst, und das Gelesene wird Teil deines Gesprächs mit Claude nach der Datenschutzerklärung von Anthropic. Der Demomodus teilt nie etwas.</li>
 <li>Die Zwischenablage wird nur gelesen, wenn du einfügst.</li>
 <li><strong>Berechtigungen:</strong> lokales Netzwerk (um ein Relay zu Hause zu erreichen) und Mitteilungen.</li>
 <li>Der <strong>Demo-Modus</strong> zeigt eingebaute Beispielunterhaltungen und baut keine Netzwerkverbindungen auf.</li>
 </ul>
 <h3>Daten löschen</h3>
 <ul>
-<li>Auf dem iPad entfernt das Löschen der App ihre Einstellungen. Auf dem Mac lösche zusätzlich <code>~/Library/Containers/me.bgrupe.WeeRelay</code>.</li>
+<li>Auf dem iPad entfernt das Löschen der App ihre Einstellungen. Auf dem Mac lösche zusätzlich <code>~/Library/Containers/me.bgrupe.WeeRelay</code> und <code>~/Library/Group Containers/VBR4P743AQ.me.bgrupe.WeeRelay</code>.</li>
 <li>Passwörter können nach dem Löschen der App im Schlüsselbund bleiben. Auf dem Mac kannst du sie in der App „Schlüsselbundverwaltung“ entfernen (Einträge namens <code>me.bgrupe.WeeRelay</code>).</li>
 </ul>
 
