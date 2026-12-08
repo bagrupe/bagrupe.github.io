@@ -74,10 +74,11 @@ Email: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <li><strong>Stored:</strong> the data you enter — vehicles (name, make, model, year, licence plate, purchase or leasing details), fuel entries, purchases and running costs with your notes, and leasing contracts. The app keeps them on your device and also remembers locally which vehicle you last selected.</li>
 <li><strong>iCloud:</strong> the app syncs your data between your devices through the private database of your own iCloud account (CloudKit). Only you can access it; I cannot. If you are not signed in to iCloud, the data stays on the device.</li>
 <li><strong>Spotlight and Siri:</strong> the vehicle name, make and model are added to the search index on your device so you can find a vehicle and open it with Siri or Shortcuts. Licence plates and costs are not indexed.</li>
+<li><strong>Claude (Mac only, optional):</strong> AutoFuchs for Mac contains a helper that lets Claude Desktop or Claude Code read what the app shows, if you add it to Claude yourself. While the app runs, it writes a copy of what its screens show to a file on your Mac (<code>~/Library/Group Containers/VBR4P743AQ.me.bgrupe.CarManager</code>): your vehicles including licence plates, their figures, and every fuel, running-cost and purchase entry. The file stays after the app quits and is not synced. AutoFuchs itself sends it nowhere. If you connect the helper to Claude, Claude reads it when you ask, and what it reads becomes part of your conversation with Claude under Anthropic’s privacy policy. The helper can change nothing. Demo mode never shares anything.</li>
 <li><strong>Import and export:</strong> an export is a JSON file containing all data of the chosen vehicles, including licence plates and notes. It is not encrypted. You choose where it is saved; if you put it on a cloud drive or share it, that service or recipient processes it. Imports read only the file you choose.</li>
 <li><strong>Permissions:</strong> none.</li>
 <li><strong>Demo mode</strong> uses invented sample data kept in memory only. It is never synced or indexed.</li>
-<li><strong>Deleting your data:</strong> delete single entries, a vehicle (Settings › Delete This Vehicle) or everything (Settings › Data Management › Delete All Data). Deletions are synced to iCloud. Deleting the app removes only the local copy; to remove the iCloud copy, delete the AutoFuchs data in your device’s iCloud storage settings.</li>
+<li><strong>Deleting your data:</strong> delete single entries, a vehicle (Settings › Delete This Vehicle) or everything (Settings › Data Management › Delete All Data). Deletions are synced to iCloud. Deleting the app removes only the local copy; to remove the iCloud copy, delete the AutoFuchs data in your device’s iCloud storage settings. On a Mac, also delete <code>~/Library/Group Containers/VBR4P743AQ.me.bgrupe.CarManager</code>.</li>
 </ul>
 
 <h2 id="homemonitor">HomeMonitor</h2>
@@ -86,11 +87,11 @@ Email: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <ul>
 <li>With your permission the app reads your primary home: rooms, accessory names, sensor values (for example temperature, humidity, air quality, motion, contact, smoke, leaks), device states, battery levels, scenes and automations.</li>
 <li>It changes devices and runs scenes only when you tell it to.</li>
-<li>HomeKit data is not sent to me or to any third party.</li>
+<li>The app sends HomeKit data neither to me nor to any third party. On a Mac you can let Claude read it (see <em>Claude</em> below).</li>
 </ul>
 <h3>Stored on your device</h3>
 <ul>
-<li>The accessory list, your alert limits and favourites, battery history (kept 3, 6 or 12 months), and an event log of alerts and home events such as motion, door contacts and security system changes (kept 7 to 90 days). The event log can reveal when people are at home; it never leaves your device.</li>
+<li>The accessory list, your alert limits and favourites, battery history (kept 3, 6 or 12 months), and an event log of alerts and home events such as motion, door contacts and security system changes (kept 7 to 90 days). The event log can reveal when people are at home; the app never sends it anywhere, and only its newest 200 entries reach Claude, and only if you connect Claude yourself (see below).</li>
 <li>Names of AirPlay speakers and TVs found on your local network.</li>
 <li>Readings and scene names for the widget and the scene control, in a container that only the app and its widget can read.</li>
 <li>The Home Assistant token and Viessmann sign-in tokens are kept in the Keychain on this device only and are not synced.</li>
@@ -110,6 +111,7 @@ Email: <a href="mailto:bgrupe@gmail.com">bgrupe@gmail.com</a></p>
 <ul>
 <li><strong>Notifications</strong> are created on your device and show room names, accessory names and values.</li>
 <li>The <strong>home summary</strong> is written by Apple Intelligence on your device.</li>
+<li><strong>Claude (Mac only, optional):</strong> HomeMonitor for Mac contains a helper that lets Claude Desktop or Claude Code read what the app shows, if you add it to Claude yourself. While the app runs, it writes a copy of what its screens show to a file on your Mac (<code>~/Library/Group Containers/group.me.bgrupe.HomeMonitor</code>): rooms, sensor values with your limits, devices and their states, batteries, scenes, automations, heating values, connection states and the newest 200 event log entries. No tokens or passwords. The file stays after the app quits. HomeMonitor itself sends it nowhere. If you connect the helper to Claude, Claude reads it when you ask, and what it reads becomes part of your conversation with Claude under Anthropic’s privacy policy. The helper can change nothing in your home or the app. Demo mode never shares anything.</li>
 <li><strong>Permissions:</strong> HomeKit, local network (to find AirPlay devices and reach Home Assistant) and notifications. On a Mac you can also let the app open at login.</li>
 <li><strong>Demo mode</strong> uses invented data, asks for no permissions and contacts no server.</li>
 </ul>
